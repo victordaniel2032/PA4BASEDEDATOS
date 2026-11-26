@@ -7,8 +7,8 @@
 **Caso:** Gestión de Clientes, Productos y Operaciones para una organización.
 
 ## 👥 Integrantes
-* **[Nombre Completo Persona 1]** - Rol: Desarrollo de Triggers y Funciones (Actividades 1 y 2) y evidencias.
-* **[Nombre Completo Persona 2]** - Rol: Desarrollo de Cursores, Seguridad y Documentación (Actividades 3 y 4).
+* **[Victor daniel aguilar de la cruz]** - Rol: Desarrollo de Triggers y Funciones (Actividades 1 y 2) y evidencias.
+* **[Erick Joseph Espinoza Arenas]** - Rol: Desarrollo de Cursores, Seguridad y Documentación (Actividades 3 y 4).
 
 ## 📖 Descripción del Problema
 Una organización requiere administrar eficientemente sus clientes, productos y operaciones mediante Microsoft SQL Server. El reto es automatizar las respuestas ante cambios en los datos, reutilizar lógica de negocio mediante funciones, evaluar críticamente el uso de cursores frente a consultas masivas, y establecer un control de acceso seguro y diferenciado para los usuarios del sistema.
